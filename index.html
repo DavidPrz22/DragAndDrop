@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <main class="container">
+        <h2 class="heading">Task Manager</h2>
+
+        <div class="drag-drop-container">
+            <ul class="box todo">
+                <li class="header">TO DO</li>
+
+                <div class="drag-drop-box todo">
+                    <li class="card" draggable="true">
+                        <div class="section-line"></div>
+                        <div class="card-content">
+                           <div class="task-details">1.Tasks details</div>
+                            <div class="tag">To do</div>
+                        </div>
+                    </li>
+                    <li class="card" draggable="true">
+                        <div class="section-line"></div>
+                        <div class="card-content">
+                           <div class="task-details">2.Tasks details</div>
+                            <div class="tag">To do</div>
+                        </div>
+                    </li>
+                    <li class="card" draggable="true">
+                        <div class="section-line"></div>
+                        <div class="card-content">
+                           <div class="task-details">3.Tasks details</div>
+                            <div class="tag">To do</div>
+                        </div>
+                    </li>
+                </div>
+            </ul>
+            <ul class="box progress">
+                <li class="header">Work In Progress</li>
+                <div class="drag-drop-box progress">
+                    <li class="card" draggable="true">
+                        <div class="section-line"></div>
+                        <div class="card-content">
+                           <div class="task-details">4.Tasks details</div>
+                            <div class="tag">In progress</div>
+                        </div>
+                    </li>
+                    <li class="card" draggable="true">
+                        <div class="section-line"></div>
+                        <div class="card-content">
+                           <div class="task-details">5.Tasks details</div>
+                            <div class="tag">In progress</div>
+                        </div>
+                    </li>
+                    <li class="card" draggable="true">
+                        <div class="section-line"></div>
+                        <div class="card-content">
+                           <div class="task-details">6.Tasks details</div>
+                            <div class="tag">In progress</div>
+                        </div>
+                    </li>
+                </div>
+            </ul>
+
+            <ul class="box completion">
+                <li class="header">COMPLETED</li>
+                <div class="drag-drop-box completion">
+                    <li class="card" draggable="true">
+                        <div class="section-line"></div>
+                        <div class="card-content">
+                           <div class="task-details">7.Tasks details</div>
+                            <div class="tag">Completed</div>
+                        </div>
+                    </li>
+                    <li class="card" draggable="true">
+                        <div class="section-line"></div>
+                        <div class="card-content">
+                           <div class="task-details">8.Tasks details</div>
+                            <div class="tag">Completed</div>
+                        </div>
+                    </li>
+                </div>
+            </ul>
+        </div>
+    </main>
+</body>
+</html>
